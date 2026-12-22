@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-Hant"><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>迎春 · 新年快樂</title>
+<link rel="icon" href="data:,"><style>
+html{height:100%}body{min-height:100vh;margin:0;background:radial-gradient(ellipse at center,#951f19,#30070b);color:#ffe5a6;font:16px system-ui;text-align:center}
+model-viewer{width:100%;height:100dvh}header,footer{pointer-events:none}button{pointer-events:auto}
+header,footer{position:fixed;left:0;right:0;text-shadow:0 1px 6px #310100}
+header{top:max(24px,env(safe-area-inset-top));letter-spacing:5px;font-weight:bold}
+footer{bottom:max(28px,env(safe-area-inset-bottom))}
+button,a{display:inline-block;color:inherit;background:#340609dc;border:1px solid #ffdb89aa;padding:11px 18px;border-radius:28px;text-decoration:none;font:inherit;margin:4px;cursor:pointer}
+p{background:#280604bb;width:fit-content;margin:12px auto;padding:8px 16px;border-radius:18px}
+[hidden]{display:none}
+</style>
+<model-viewer src="newyear.glb" ios-src="newyear.usdz" ar ar-modes="webxr scene-viewer quick-look" autoplay camera-controls camera-orbit="0deg 72deg auto" shadow-intensity="1" alt="旋轉的新年快樂立體文字">
+<footer slot="ar-button"><button>放到桌面</button></footer>
+</model-viewer>
+<header>✦ 迎春 AR ✦</header>
+<footer id="status"><p>載入立體文字中…</p></footer>
+<script src="app.js"></script><script type="module" src="viewer.js"></script></html>
